@@ -1,7 +1,7 @@
 Welcome to the common_libraries wiki!
 
 
-Just a note, the radio commands are not finished. They don't have delays implemented. 
+Just a note, the radio commands are not finished. They don't have delays implemented. But the majority are finished. There are a few library files that i started but never completed. 
 
 
 I designed these file in such a way that it'll work in Keil IDE as well as Atollic True Studio (currently called STM32CubeIDE). 
